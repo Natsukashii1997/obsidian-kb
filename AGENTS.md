@@ -1,6 +1,6 @@
 # Obsidian 知识库 协作约定（Codex / Claude 必读）
 
-常浩的 Obsidian 知识库（`/Users/nat/Documents/Obsidian Vault`）的工程仓库：记这个项目的进度、交接、验收和以后的维护脚本，让 Claude、Codex、Hermes 都先按 Vault 了解常浩。**Vault 正文不在本仓库，也永远不进本仓库。** 进入顺序：本文件 → [CURRENT.md](CURRENT.md)（当前状态与唯一下一步）。需求以 Vault 里的项目卡 `10 项目/Obsidian 第二大脑改造.md` 为准（受限，只在本机读，不往本仓库抄）。所有面向用户的文字用简体中文。本文件只放怎么开始和做什么事之前读哪份；操作细节在 [docs/OPERATIONS.md](docs/OPERATIONS.md)，按需读对应一节。
+常浩的 Obsidian 知识库（`/Users/nat/Documents/Obsidian Vault`）的工程仓库：记这个项目的进度、交接、验收和以后的维护脚本，让 Claude、Codex、Hermes 都先按 Vault 了解常浩。**Vault 正文不在本仓库，也永远不进本仓库。** 进入顺序：本文件 → [CURRENT.md](CURRENT.md)（当前状态与唯一下一步）。需求以 Vault 里的项目卡 `10 项目/Obsidian KB 知识库.md` 为准（受限，只在本机读，不往本仓库抄）。所有面向用户的文字用简体中文。本文件只放怎么开始和做什么事之前读哪份；操作细节在 [docs/OPERATIONS.md](docs/OPERATIONS.md)，按需读对应一节。
 
 ## 两个仓库怎么分
 
@@ -16,7 +16,7 @@
 
 | 要做的事 | 先读 |
 |---|---|
-| 改需求、加功能、跑验收 | Vault 项目卡 `10 项目/Obsidian 第二大脑改造.md`（本机读） |
+| 改需求、加功能、跑验收 | Vault 项目卡 `10 项目/Obsidian KB 知识库.md`（本机读） |
 | 往 Vault 里写、改、移动、删除 | Vault 的 `AGENTS.md`，按它的确认和禁止项做；Vault 的提交只在 Vault 里做 |
 | 改检索工具 `vault-read` | 代码在 Vault 的 `.claude/scripts/vault_mcp.py`，改 `.claude/` 要常浩先确认（Vault AGENTS） |
 | 改 Hermes 的 vault 技能 | 数字分身仓库 `hermes/skills/vault/` |
