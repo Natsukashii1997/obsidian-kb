@@ -41,21 +41,6 @@ node scripts/check-rules.mjs     # 只跑通用规则检查
 git config core.hooksPath scripts/hooks   # 装提交、推送前的必经检查（每个克隆、每台电脑各一次；不用 --no-verify 绕过）
 ```
 
-## 结构
-
-```
-AGENTS.md            入口（本文件）
-CURRENT.md           当前状态与唯一下一步；每轮交接写在顶部
-docs/
-  agents/            Matt Pocock 技能读的约定：issue 看板、分流标签、领域文档
-  LESSONS.md         本项目的坑（排障、改脚本前先搜）
-  OPERATIONS.md      操作手册：交接写法、报告与验收
-  templates/handoff.md  交接一节的骨架
-scripts/
-  check-rules.mjs    通用规则检查（只查机器能判定的）
-tests/               node:test 测试
-```
-
 ## Agent skills
 
 开发流程用 Matt Pocock skills（`~/.agents/skills/`）：大活走 `to-spec` → `to-tickets` → `implement` / `tdd` → `code-review` → PR；小改（一张 issue、一天内做完）跳过 `to-spec`。Claude 用 `/技能名`，Codex 用 `$技能名`；这几个技能只在点名时加载，不会自动触发。
