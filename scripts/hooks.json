@@ -1,0 +1,6 @@
+{
+  "说明": [
+    "推送前检查的实现在 agent-kit git-hooks/（写法见那里的 config.mjs），本仓库只写和默认值不同的地方（2026-12-12 从本仓库自己的 scripts/check-rules.mjs 副本迁来，#12）。",
+    "本仓库全用默认值：推送前跑 node --test tests/*.test.mjs，规则检查扫 src、server（目前都不存在，跳过）和 scripts、bin 下的 shell 脚本，依赖白名单为空，和迁移前一样。"
+  ]
+}

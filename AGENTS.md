@@ -37,8 +37,8 @@
 
 ```sh
 node --test tests/*.test.mjs     # 交接格式 + 通用规则（含自测）
-node scripts/check-rules.mjs     # 只跑通用规则检查
-git config core.hooksPath scripts/hooks   # 装提交、推送前的必经检查（每个克隆、每台电脑各一次；不用 --no-verify 绕过）
+node ~/Documents/ChatGPT/个人/work/agent-kit/git-hooks/check-rules.mjs   # 只跑通用规则检查
+git config core.hooksPath scripts/hooks   # 装提交、推送前的必经检查（每个克隆、每台电脑各一次；不用 --no-verify 绕过）；钩子只转发到 agent-kit 共用实现，本机先在 agent-kit 跑 node tools/install.mjs --apply，本仓库设置在 scripts/hooks.json
 ```
 
 ## Agent skills
@@ -63,7 +63,7 @@ single-context：根目录 `GLOSSARY.md` 与 `docs/adr/`，用到时再建。见
 
 - **Vault 内容不进本仓库**：不复制、不摘抄笔记正文、标题清单、索引数据或检索结果；交接和验收记录只写结论、数量和笔记路径（《工程流程》第 7 节）。拿不准某段算不算正文，按受限处理，不写。
 - 验证用的备份、日志等证据放 `~/Library/Application Support/obsidian-kb/evidence/`，不放 `/tmp`（全局坑 G-01）；私人数据与完整日志不进仓库。
-- 本机服务只监听 127.0.0.1；新增依赖先改 `scripts/check-rules.mjs` 的 `ALLOWED_DEPS`，并在交接里说明理由（`check-rules` 会查）。
+- 本机服务只监听 127.0.0.1；新增依赖先改 `scripts/hooks.json` 的 `checkRules.allowedDeps`，并在交接里说明理由（`check-rules` 会查）。
 - 页面上的时间经统一的格式化函数按北京时间显示，不直接截取 ISO 字符串（全局坑 G-02，`check-rules` 会查）。
 
 ## 交接格式
